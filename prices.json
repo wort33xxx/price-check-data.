@@ -1,8 +1,13 @@
 {
+  "updated": "2026-12-24",
   "cities": [
     {
       "id": "rome",
       "name": "Rome",
+      "country": "Italy",
+      "timeZone": "Europe/Rome",
+      "latitude": 41.8967,
+      "longitude": 12.4822,
       "currency": "EUR",
       "prices": [
         {
@@ -37,6 +42,26 @@
                 "url": "https://romamobilita.it/muoversi-a-roma/taxi/"
               }
             ]
+          },
+          "meter": {
+            "base": 3.5,
+            "weekendBase": 5,
+            "nightBase": 7.5,
+            "steps": [
+              {
+                "upToKm": 5.26,
+                "perKm": 1.33
+              },
+              {
+                "upToKm": 22.5,
+                "perKm": 1.45
+              },
+              {
+                "perKm": 1.73
+              }
+            ],
+            "waitPerMinute": 0.543,
+            "extras": "Extra bags and phone bookings cost more."
           }
         },
         {
@@ -245,6 +270,10 @@
     {
       "id": "istanbul",
       "name": "Istanbul",
+      "country": "Türkiye",
+      "timeZone": "Europe/Istanbul",
+      "latitude": 41.0082,
+      "longitude": 28.9784,
       "currency": "TRY",
       "prices": [
         {
@@ -279,6 +308,17 @@
                 "url": "https://taksimus.com.tr/istanbul-taksimetre-fiyatlari"
               }
             ]
+          },
+          "meter": {
+            "base": 71.94,
+            "steps": [
+              {
+                "perKm": 47.92
+              }
+            ],
+            "waitPerMinute": 9.98,
+            "minimum": 230,
+            "extras": "Tolls are extra. Short rides cost at least ₺230."
           }
         },
         {
@@ -479,6 +519,10 @@
     {
       "id": "bangkok",
       "name": "Bangkok",
+      "country": "Thailand",
+      "timeZone": "Asia/Bangkok",
+      "latitude": 13.7563,
+      "longitude": 100.5018,
       "currency": "THB",
       "prices": [
         {
@@ -513,6 +557,25 @@
                 "url": "https://djnajade.com/taxi-in-bangkok/"
               }
             ]
+          },
+          "meter": {
+            "base": 35,
+            "includedKm": 1,
+            "steps": [
+              {
+                "upToKm": 10,
+                "perKm": 6.5
+              },
+              {
+                "upToKm": 20,
+                "perKm": 7
+              },
+              {
+                "perKm": 8
+              }
+            ],
+            "waitPerMinute": 3,
+            "extras": "Expressway tolls are extra. Large taxis start ฿5 higher."
           }
         },
         {
@@ -726,6 +789,10 @@
     {
       "id": "prague",
       "name": "Prague",
+      "country": "Czechia",
+      "timeZone": "Europe/Prague",
+      "latitude": 50.0755,
+      "longitude": 14.4378,
       "currency": "CZK",
       "prices": [
         {
@@ -764,6 +831,16 @@
                 "url": "https://praha.eu/taxi"
               }
             ]
+          },
+          "meter": {
+            "base": 70,
+            "steps": [
+              {
+                "perKm": 42
+              }
+            ],
+            "waitPerMinute": 7,
+            "extras": "These are the city’s maximum rates. App rides have no maximum."
           }
         },
         {
@@ -893,7 +970,8 @@
                 "url": "https://www.kupi.cz/slevy/mineralni-pramenite-vody"
               }
             ],
-            "saleFrom": 14.9
+            "saleFrom": 14.9,
+            "saleUntil": "2026-12-31"
           }
         },
         {
@@ -911,7 +989,8 @@
                 "url": "https://www.kupi.cz/slevy/limonady"
               }
             ],
-            "saleFrom": 24.9
+            "saleFrom": 24.9,
+            "saleUntil": "2026-12-24"
           }
         },
         {
@@ -929,7 +1008,8 @@
                 "url": "https://www.kupi.cz/slevy/pivo"
               }
             ],
-            "saleFrom": 12.9
+            "saleFrom": 12.9,
+            "saleUntil": "2026-12-31"
           }
         },
         {
@@ -947,7 +1027,8 @@
                 "url": "https://www.kupi.cz/slevy/mleko"
               }
             ],
-            "saleFrom": 21.9
+            "saleFrom": 21.9,
+            "saleUntil": "2026-12-28"
           }
         },
         {
@@ -972,6 +1053,10 @@
     {
       "id": "yerevan",
       "name": "Yerevan",
+      "country": "Armenia",
+      "timeZone": "Asia/Yerevan",
+      "latitude": 40.1776,
+      "longitude": 44.5126,
       "currency": "AMD",
       "prices": [
         {
@@ -1208,6 +1293,1336 @@
               {
                 "name": "Matenadaran",
                 "url": "https://matenadaran.am/en/matenadaran/museum-and-gallery/working-hours-and-tickets/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "country": "France",
+      "timeZone": "Europe/Paris",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "currency": "EUR",
+      "prices": [
+        {
+          "category": "airportTaxi",
+          "detail": "Charles de Gaulle Airport to central Paris, per car",
+          "note": "Flat fare set by law: €56 to the right bank of the Seine, €65 to the left bank. From Orly: €45 or €36.",
+          "usual": {
+            "low": 56,
+            "high": 65,
+            "kind": "official",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Service-Public, French government",
+                "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F22127"
+              }
+            ]
+          }
+        },
+        {
+          "category": "cityTaxi",
+          "detail": "5 km ride in the city, per car",
+          "note": "Low: weekday daytime with no traffic. High: evening ride with 10 minutes of slow traffic. The minimum fare is €8.",
+          "usual": {
+            "low": 9.5,
+            "high": 20.1,
+            "kind": "calculated",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Taxi to Paris, 2026 rates",
+                "url": "https://taxitoparis.com/blog/tarifs-taxi-paris/"
+              }
+            ]
+          },
+          "meter": {
+            "base": 3,
+            "steps": [
+              {
+                "perKm": 1.3
+              }
+            ],
+            "nightPerKm": 1.66,
+            "waitPerMinute": 0.659,
+            "nightWaitPerMinute": 0.876,
+            "nightFrom": 17,
+            "nightTo": 10,
+            "minimum": 8,
+            "extras": "The higher rate also applies all day on Sundays and public holidays."
+          }
+        },
+        {
+          "category": "airportTransit",
+          "detail": "RER train to or from the airport, one way",
+          "note": null,
+          "usual": {
+            "low": 14,
+            "high": 14,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Info Paris",
+                "url": "https://info-paris.fr/ticket-de-metro-paris/"
+              },
+              {
+                "name": "Paris Authority",
+                "url": "https://parisauthority.com/en/articles/prix-a-paris"
+              }
+            ]
+          }
+        },
+        {
+          "category": "transitTicket",
+          "detail": "Single metro, train or RER ticket",
+          "note": "Not valid to the airports. A bus or tram ticket costs €2.05.",
+          "usual": {
+            "low": 2.55,
+            "high": 2.55,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Info Paris",
+                "url": "https://info-paris.fr/ticket-de-metro-paris/"
+              },
+              {
+                "name": "Paris Authority",
+                "url": "https://parisauthority.com/en/articles/prix-a-paris"
+              }
+            ]
+          }
+        },
+        {
+          "category": "coffee",
+          "detail": "Espresso at the counter",
+          "note": "At a table or on a terrace it is usually €2.50 to €4.",
+          "usual": {
+            "low": 1.5,
+            "high": 2.5,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Paris Authority",
+                "url": "https://parisauthority.com/en/articles/prix-a-paris"
+              }
+            ]
+          }
+        },
+        {
+          "category": "quickMeal",
+          "detail": "Ham and butter baguette to go",
+          "note": "Prices from two well-known places. Gourmet versions cost more.",
+          "usual": {
+            "low": 4.6,
+            "high": 6.5,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Chez Flo menu",
+                "url": "https://boulangerie-chezflo.com/sandwicherie/sandwich-jambon-beurre"
+              },
+              {
+                "name": "Infos Paris",
+                "url": "https://www.infos-paris.fr/sandwich-jambon-beurre-paris/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "beer",
+          "detail": "Pint of beer in a bar",
+          "note": "Low: average at happy hour. High: average across more than 120 bars.",
+          "usual": {
+            "low": 4.98,
+            "high": 6.76,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Paris Authority",
+                "url": "https://parisauthority.com/en/articles/prix-a-paris"
+              }
+            ]
+          }
+        },
+        {
+          "category": "attraction",
+          "detail": "Louvre, adult ticket",
+          "note": "€22 for residents of the European Economic Area, €32 for other visitors.",
+          "usual": {
+            "low": 22,
+            "high": 32,
+            "kind": "official",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Louvre",
+                "url": "https://www.louvre.fr/visiter/horaires-tarifs"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "dubrovnik",
+      "name": "Dubrovnik",
+      "country": "Croatia",
+      "timeZone": "Europe/Zagreb",
+      "latitude": 42.6507,
+      "longitude": 18.0944,
+      "currency": "EUR",
+      "prices": [
+        {
+          "category": "airportTaxi",
+          "detail": "Dubrovnik Airport to the Old Town, per car",
+          "note": "About €40 by day and €48 at night.",
+          "usual": {
+            "low": 40,
+            "high": 48,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "The Balkan Guide",
+                "url": "https://www.thebalkanguide.com/practical/dubrovnik-airport-transfer/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "airportTransit",
+          "detail": "Platanus airport shuttle, one way",
+          "note": null,
+          "usual": {
+            "low": 10,
+            "high": 10,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "The Balkan Guide",
+                "url": "https://www.thebalkanguide.com/practical/dubrovnik-airport-transfer/"
+              },
+              {
+                "name": "VIP Walk Dubrovnik",
+                "url": "https://www.vipwalk-dubrovnik.com/is-dubrovnik-expensive-2026/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "transitTicket",
+          "detail": "Single city bus ticket, 1 hour",
+          "note": "€1.73 bought in advance, €2.50 on the bus.",
+          "usual": {
+            "low": 1.73,
+            "high": 2.5,
+            "kind": "official",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Libertas Dubrovnik",
+                "url": "https://libertasdubrovnik.hr/cjenik"
+              }
+            ]
+          }
+        },
+        {
+          "category": "coffee",
+          "detail": "Espresso or coffee",
+          "note": "Cafés outside the Old Town are often cheaper.",
+          "usual": {
+            "low": 2.5,
+            "high": 4,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "VIP Walk Dubrovnik",
+                "url": "https://www.vipwalk-dubrovnik.com/is-dubrovnik-expensive-2026/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "quickMeal",
+          "detail": "Bakery snack or takeaway, per person",
+          "note": null,
+          "usual": {
+            "low": 5,
+            "high": 12,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "VIP Walk Dubrovnik",
+                "url": "https://www.vipwalk-dubrovnik.com/is-dubrovnik-expensive-2026/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "dinner",
+          "detail": "Mid-range restaurant, per person",
+          "note": null,
+          "usual": {
+            "low": 25,
+            "high": 45,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "VIP Walk Dubrovnik",
+                "url": "https://www.vipwalk-dubrovnik.com/is-dubrovnik-expensive-2026/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "beer",
+          "detail": "Beer in a bar or restaurant",
+          "note": null,
+          "usual": {
+            "low": 4,
+            "high": 7,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "VIP Walk Dubrovnik",
+                "url": "https://www.vipwalk-dubrovnik.com/is-dubrovnik-expensive-2026/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketWater",
+          "detail": "1.5 l still water",
+          "note": "From the daily price lists of four Tommy supermarkets in Dubrovnik. Other shops can charge differently.",
+          "usual": {
+            "low": 0.79,
+            "high": 0.95,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Tommy price lists, 23 December 2026",
+                "url": "https://www.tommy.hr/objava-cjenika"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketCola",
+          "detail": "1.5 l bottle of Coca-Cola",
+          "note": "From the daily price lists of four Tommy supermarkets in Dubrovnik. Other shops can charge differently.",
+          "usual": {
+            "low": 2.09,
+            "high": 2.15,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Tommy price lists, 23 December 2026",
+                "url": "https://www.tommy.hr/objava-cjenika"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketBeer",
+          "detail": "0.5 l bottle or can of Karlovačko",
+          "note": "From the daily price lists of four Tommy supermarkets in Dubrovnik. Other shops can charge differently.",
+          "usual": {
+            "low": 1.19,
+            "high": 1.59,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Tommy price lists, 23 December 2026",
+                "url": "https://www.tommy.hr/objava-cjenika"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketMilk",
+          "detail": "1 l milk",
+          "note": "Low: long-life own brand. High: fresh milk. From the daily price lists of four Tommy supermarkets in Dubrovnik. Other shops can charge differently.",
+          "usual": {
+            "low": 0.75,
+            "high": 1.65,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Tommy price lists, 23 December 2026",
+                "url": "https://www.tommy.hr/objava-cjenika"
+              }
+            ]
+          }
+        },
+        {
+          "category": "attraction",
+          "detail": "City Walls, adult ticket",
+          "note": "€40 from March to November, about €20 in winter.",
+          "usual": {
+            "low": 20,
+            "high": 40,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Dubrovnik Local Guides",
+                "url": "https://www.dubrovniklocalguides.com/insider-s-guide-to-buying-the-tickets-for-the-walls-of-dubrovnik-in-2026"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sofia",
+      "name": "Sofia",
+      "country": "Bulgaria",
+      "timeZone": "Europe/Sofia",
+      "latitude": 42.6977,
+      "longitude": 23.3219,
+      "currency": "EUR",
+      "prices": [
+        {
+          "category": "airportTaxi",
+          "detail": "Sofia Airport to the city centre, per car",
+          "note": "On the meter of a licensed taxi from the official desk in arrivals.",
+          "usual": {
+            "low": 13,
+            "high": 14,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Weekend in Sofia",
+                "url": "https://weekendinsofia.co.uk/taxis-sofia/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "cityTaxi",
+          "detail": "5 km ride in the city, per car",
+          "note": "Low: daytime with no traffic. High: night ride with 10 minutes of slow traffic. Rates of one large company; others can differ.",
+          "usual": {
+            "low": 5.54,
+            "high": 9.19,
+            "kind": "calculated",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "OK Supertrans",
+                "url": "https://www.oktaxi.net/en/tarifi"
+              }
+            ]
+          },
+          "meter": {
+            "base": 1.59,
+            "nightBase": 1.79,
+            "steps": [
+              {
+                "perKm": 0.79
+              }
+            ],
+            "nightPerKm": 0.9,
+            "waitPerMinute": 0.29,
+            "extras": "Ordering a car by phone or app costs €0.69 more."
+          }
+        },
+        {
+          "category": "airportTransit",
+          "detail": "Metro from Terminal 2 to the centre",
+          "note": null,
+          "usual": {
+            "low": 0.8,
+            "high": 0.8,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "SoFun",
+                "url": "https://sofun.bg/sofun/public/blog/getting-around-sofia-guide"
+              }
+            ]
+          }
+        },
+        {
+          "category": "transitTicket",
+          "detail": "Single metro, bus or tram ride",
+          "note": "Paid by contactless card. Never more than €2 a day.",
+          "usual": {
+            "low": 0.8,
+            "high": 0.8,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "SoFun",
+                "url": "https://sofun.bg/sofun/public/blog/getting-around-sofia-guide"
+              }
+            ]
+          }
+        },
+        {
+          "category": "coffee",
+          "detail": "Coffee in a café",
+          "note": null,
+          "usual": {
+            "low": 1.5,
+            "high": 3,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Innovires",
+                "url": "https://innovires.com/tax-residency/blog/cost-of-living-sofia-expats.html"
+              },
+              {
+                "name": "Bulgaria Journey",
+                "url": "https://bulgariajourney.com/first-timers-guide-to-sofia-essential-tips-for-your-trip/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "quickMeal",
+          "detail": "Lunch menu in a local restaurant",
+          "note": null,
+          "usual": {
+            "low": 7,
+            "high": 12,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Innovires",
+                "url": "https://innovires.com/tax-residency/blog/cost-of-living-sofia-expats.html"
+              }
+            ]
+          }
+        },
+        {
+          "category": "dinner",
+          "detail": "Mid-range restaurant, per person, without wine",
+          "note": "The source gives the price in leva; converted at the official rate.",
+          "usual": {
+            "low": 18,
+            "high": 31,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Bulgaria Journey",
+                "url": "https://bulgariajourney.com/first-timers-guide-to-sofia-essential-tips-for-your-trip/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "beer",
+          "detail": "0.5 l local beer in a bar",
+          "note": null,
+          "usual": {
+            "low": 2,
+            "high": 3.5,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Innovires",
+                "url": "https://innovires.com/tax-residency/blog/cost-of-living-sofia-expats.html"
+              },
+              {
+                "name": "Bulgaria Journey",
+                "url": "https://bulgariajourney.com/first-timers-guide-to-sofia-essential-tips-for-your-trip/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketWater",
+          "detail": "1.5 l bottle",
+          "note": "Typical shelf prices across supermarket chains, 23 December 2026. Kiosks and petrol stations charge more.",
+          "usual": {
+            "low": 0.54,
+            "high": 0.79,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Kolko Struva, consumer protection commission",
+                "url": "https://kolkostruva.bg/opendata"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketMilk",
+          "detail": "1 l fresh milk",
+          "note": "Typical shelf prices across supermarket chains, 23 December 2026. Kiosks and petrol stations charge more.",
+          "usual": {
+            "low": 1.35,
+            "high": 1.89,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Kolko Struva, consumer protection commission",
+                "url": "https://kolkostruva.bg/opendata"
+              }
+            ]
+          }
+        },
+        {
+          "category": "attraction",
+          "detail": "Boyana Church, adult ticket",
+          "note": "The source gives 10 leva; converted at the official rate.",
+          "usual": {
+            "low": 5.12,
+            "high": 5.12,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Bulgaria Journey",
+                "url": "https://bulgariajourney.com/first-timers-guide-to-sofia-essential-tips-for-your-trip/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vienna",
+      "name": "Vienna",
+      "country": "Austria",
+      "timeZone": "Europe/Vienna",
+      "latitude": 48.2082,
+      "longitude": 16.3738,
+      "currency": "EUR",
+      "prices": [
+        {
+          "category": "airportTaxi",
+          "detail": "Vienna Airport to the city centre, per car",
+          "note": "Metered taxi from the rank. The source, a taxi company, sells the same ride at a fixed €44.",
+          "usual": {
+            "low": 35,
+            "high": 60,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "ATAV Vienna airport guide",
+                "url": "https://www.atav.at/blog/vienna-airport-to-city-center-guide"
+              }
+            ]
+          }
+        },
+        {
+          "category": "airportTransit",
+          "detail": "City Airport Train ticket, one way",
+          "note": "A bus runs instead of the train during railway works.",
+          "usual": {
+            "low": 14.9,
+            "high": 14.9,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "ATAV Vienna airport guide",
+                "url": "https://www.atav.at/blog/vienna-airport-to-city-center-guide"
+              }
+            ]
+          }
+        },
+        {
+          "category": "transitTicket",
+          "detail": "Single ticket, Vienna core zone",
+          "note": "€3 in the app, €3.20 on paper.",
+          "usual": {
+            "low": 3,
+            "high": 3.2,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Finepassport",
+                "url": "https://finepassport.com/public-transport-vienna/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "coffee",
+          "detail": "Melange in a coffee house",
+          "note": null,
+          "usual": {
+            "low": 4,
+            "high": 6,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Vienna Itinerary",
+                "url": "https://viennaitinerary.com/vienna-budget-guide"
+              },
+              {
+                "name": "MINT Vienna guide",
+                "url": "https://mintaustria.com/en/blog/is-vienna-expensive-visitor-budget-guide"
+              }
+            ]
+          }
+        },
+        {
+          "category": "quickMeal",
+          "detail": "Sausage with bread from a street stand",
+          "note": null,
+          "usual": {
+            "low": 3,
+            "high": 6,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Vienna Itinerary",
+                "url": "https://viennaitinerary.com/vienna-budget-guide"
+              },
+              {
+                "name": "MINT Vienna guide",
+                "url": "https://mintaustria.com/en/blog/is-vienna-expensive-visitor-budget-guide"
+              }
+            ]
+          }
+        },
+        {
+          "category": "dinner",
+          "detail": "Wiener schnitzel in a restaurant",
+          "note": "Near the main sights it can cost up to €32.",
+          "usual": {
+            "low": 10,
+            "high": 21.9,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "MINT Vienna guide",
+                "url": "https://mintaustria.com/en/blog/is-vienna-expensive-visitor-budget-guide"
+              },
+              {
+                "name": "Kid Voyage, menu prices",
+                "url": "https://kidvoyage.com/articles/vienna-food-prices-cafes-restaurants"
+              }
+            ]
+          }
+        },
+        {
+          "category": "beer",
+          "detail": "0.5 l draught beer in a bar",
+          "note": "Low: bar average. High: tourist spots.",
+          "usual": {
+            "low": 4.9,
+            "high": 6.9,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "MINT Vienna guide",
+                "url": "https://mintaustria.com/en/blog/is-vienna-expensive-visitor-budget-guide"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketBeer",
+          "detail": "0.5 l beer",
+          "note": null,
+          "usual": {
+            "low": 1.19,
+            "high": 1.59,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "MINT Vienna guide",
+                "url": "https://mintaustria.com/en/blog/is-vienna-expensive-visitor-budget-guide"
+              }
+            ]
+          }
+        },
+        {
+          "category": "attraction",
+          "detail": "Schönbrunn Palace with audio guide, adult",
+          "note": "€30 for the State Apartments, €42 for the Palace Ticket.",
+          "usual": {
+            "low": 30,
+            "high": 42,
+            "kind": "official",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Schönbrunn Palace",
+                "url": "https://www.schoenbrunn.at/en/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "country": "Spain",
+      "timeZone": "Europe/Madrid",
+      "latitude": 41.3874,
+      "longitude": 2.1686,
+      "currency": "EUR",
+      "prices": [
+        {
+          "category": "airportTaxi",
+          "detail": "El Prat Airport to the city centre, per car",
+          "note": "Metered, with the €4.60 airport supplement included.",
+          "usual": {
+            "low": 35,
+            "high": 45,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "QuickPickups",
+                "url": "https://www.quickpickups.es/en/blog/precio-tiempo-traslados-aeropuerto-barcelona-2026"
+              }
+            ]
+          }
+        },
+        {
+          "category": "cityTaxi",
+          "detail": "5 km ride in the city, per car",
+          "note": "Low: weekday daytime with no traffic. High: evening or weekend ride with 10 minutes of slow traffic.",
+          "usual": {
+            "low": 9.55,
+            "high": 15.73,
+            "kind": "calculated",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "AMB, Barcelona metropolitan area",
+                "url": "https://taxi.amb.cat/en/usuari/tarifes"
+              }
+            ]
+          },
+          "meter": {
+            "base": 2.8,
+            "steps": [
+              {
+                "perKm": 1.35
+              }
+            ],
+            "nightPerKm": 1.66,
+            "waitPerMinute": 0.4625,
+            "nightFrom": 20,
+            "nightTo": 8,
+            "extras": "The higher rate also applies all day at weekends and on public holidays. Airport rides cost €4.60 more."
+          }
+        },
+        {
+          "category": "airportTransit",
+          "detail": "Aerobús to Plaça de Catalunya, one way",
+          "note": null,
+          "usual": {
+            "low": 7.45,
+            "high": 7.75,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Barcelona Trip",
+                "url": "https://www.barcelona-trip.com/guides/getting-to-barcelona-airport/"
+              },
+              {
+                "name": "Travel Gingers",
+                "url": "https://travelgingers.cz/en/barcelona-public-transport/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "transitTicket",
+          "detail": "Single metro or bus ticket",
+          "note": "Not valid at the airport metro stations, where a ticket costs €5.90.",
+          "usual": {
+            "low": 2.9,
+            "high": 2.9,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Travel Gingers",
+                "url": "https://travelgingers.cz/en/barcelona-public-transport/"
+              },
+              {
+                "name": "Barcelona Trip",
+                "url": "https://www.barcelona-trip.com/guides/getting-to-barcelona-airport/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "coffee",
+          "detail": "Coffee with milk",
+          "note": "At a table it can cost €3 to €4.",
+          "usual": {
+            "low": 1.5,
+            "high": 2.5,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Miles and Flavors",
+                "url": "https://milesandflavors.com/barcelona-travel-costs/"
+              },
+              {
+                "name": "Tourme",
+                "url": "https://www.tourme.app/es/blog/what-to-eat-in-barcelona-food-guide-2026"
+              }
+            ]
+          }
+        },
+        {
+          "category": "quickMeal",
+          "detail": "Set lunch (menú del día), three courses with a drink",
+          "note": null,
+          "usual": {
+            "low": 12,
+            "high": 18,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Miles and Flavors",
+                "url": "https://milesandflavors.com/barcelona-travel-costs/"
+              },
+              {
+                "name": "Tourme",
+                "url": "https://www.tourme.app/es/blog/what-to-eat-in-barcelona-food-guide-2026"
+              }
+            ]
+          }
+        },
+        {
+          "category": "dinner",
+          "detail": "Mid-range restaurant, per person",
+          "note": null,
+          "usual": {
+            "low": 20,
+            "high": 35,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Miles and Flavors",
+                "url": "https://milesandflavors.com/barcelona-travel-costs/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "beer",
+          "detail": "Small draught beer in a bar",
+          "note": null,
+          "usual": {
+            "low": 2.5,
+            "high": 4,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Tourism Attractions",
+                "url": "https://tourismattractions.net/spain/budget-travel-barcelona-tips"
+              }
+            ]
+          }
+        },
+        {
+          "category": "attraction",
+          "detail": "Sagrada Família, adult ticket",
+          "note": "High: with tower access or a guided tour.",
+          "usual": {
+            "low": 26,
+            "high": 36,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Tourism Attractions",
+                "url": "https://tourismattractions.net/spain/budget-travel-barcelona-tips"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "saint-petersburg",
+      "name": "Saint Petersburg",
+      "country": "Russia",
+      "timeZone": "Europe/Moscow",
+      "latitude": 59.9343,
+      "longitude": 30.3351,
+      "currency": "RUB",
+      "prices": [
+        {
+          "category": "airportTaxi",
+          "detail": "Between Pulkovo Airport and the centre, per car",
+          "note": "Ordered in an app. Rides from the airport, rush hour and bad weather cost more.",
+          "usual": {
+            "low": 600,
+            "high": 1200,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Excurspb",
+                "url": "https://excurspb.ru/articles/skolko-stoit-poezdka-v-peterburg-byudzhet-2026/"
+              },
+              {
+                "name": "Russian Tours",
+                "url": "https://russian.tours/otdyh-v-sankt-peterburge-2026-gid-po-gorodu-cenam-i-marshrutam"
+              }
+            ]
+          }
+        },
+        {
+          "category": "cityTaxi",
+          "detail": "Ride within the centre, per car",
+          "note": "Ordered in an app.",
+          "usual": {
+            "low": 200,
+            "high": 500,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Excurspb",
+                "url": "https://excurspb.ru/articles/skolko-stoit-poezdka-v-peterburg-byudzhet-2026/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "transitTicket",
+          "detail": "Single metro ride",
+          "note": "65 with a Podorozhnik card, 95 with a token.",
+          "usual": {
+            "low": 65,
+            "high": 95,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Excurspb",
+                "url": "https://excurspb.ru/articles/skolko-stoit-poezdka-v-peterburg-byudzhet-2026/"
+              },
+              {
+                "name": "Russian Tours",
+                "url": "https://russian.tours/otdyh-v-sankt-peterburge-2026-gid-po-gorodu-cenam-i-marshrutam"
+              }
+            ]
+          }
+        },
+        {
+          "category": "coffee",
+          "detail": "Coffee to go",
+          "note": "Chains charge 150 to 300, speciality coffee shops 250 to 450.",
+          "usual": {
+            "low": 150,
+            "high": 450,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Excurspb",
+                "url": "https://excurspb.ru/articles/skolko-stoit-poezdka-v-peterburg-byudzhet-2026/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "quickMeal",
+          "detail": "Weekday set lunch, three courses",
+          "note": null,
+          "usual": {
+            "low": 450,
+            "high": 900,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Excurspb",
+                "url": "https://excurspb.ru/articles/skolko-stoit-poezdka-v-peterburg-byudzhet-2026/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "dinner",
+          "detail": "Mid-range café or restaurant, per person",
+          "note": null,
+          "usual": {
+            "low": 1200,
+            "high": 2500,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Excurspb",
+                "url": "https://excurspb.ru/articles/skolko-stoit-poezdka-v-peterburg-byudzhet-2026/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "attraction",
+          "detail": "Hermitage, Main Museum Complex",
+          "note": null,
+          "usual": {
+            "low": 500,
+            "high": 1200,
+            "kind": "official",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "State Hermitage Museum",
+                "url": "https://www.hermitagemuseum.org/tickets"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo",
+      "name": "Tokyo",
+      "country": "Japan",
+      "timeZone": "Asia/Tokyo",
+      "latitude": 35.6812,
+      "longitude": 139.7671,
+      "currency": "JPY",
+      "prices": [
+        {
+          "category": "airportTaxi",
+          "detail": "Narita Airport to central Tokyo, per car",
+          "note": "Haneda Airport is much closer: a flat fare to Shinjuku is about 9,000 yen.",
+          "usual": {
+            "low": 22000,
+            "high": 30100,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Go2 Japan",
+                "url": "https://go2-japan.com/blog/is-japan-expensive-2026/"
+              },
+              {
+                "name": "TaxiFare, published tariffs",
+                "url": "https://taxifare.org/jp/tokyo/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "cityTaxi",
+          "detail": "5 km ride in the city, per car",
+          "note": "Low: daytime with no traffic. High: night ride with 10 minutes of slow traffic.",
+          "usual": {
+            "low": 2224,
+            "high": 3416,
+            "kind": "calculated",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "TaxiFare, published tariffs",
+                "url": "https://taxifare.org/jp/tokyo/"
+              },
+              {
+                "name": "News On Japan, April 2026 rise",
+                "url": "https://newsonjapan.com/article/148978.php"
+              }
+            ]
+          },
+          "meter": {
+            "base": 500,
+            "includedKm": 1,
+            "steps": [
+              {
+                "perKm": 431.03
+              }
+            ],
+            "nightPerKm": 517.24,
+            "waitPerMinute": 70.59,
+            "nightWaitPerMinute": 84.71,
+            "nightFrom": 22,
+            "nightTo": 5,
+            "extras": "Expressway tolls and phone bookings cost more."
+          }
+        },
+        {
+          "category": "airportTransit",
+          "detail": "Narita Express to Tokyo, one way",
+          "note": null,
+          "usual": {
+            "low": 3070,
+            "high": 3250,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Go2 Japan",
+                "url": "https://go2-japan.com/blog/is-japan-expensive-2026/"
+              },
+              {
+                "name": "Radical Storage",
+                "url": "https://radicalstorage.com/travel/is-tokyo-expensive/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "transitTicket",
+          "detail": "Single metro ride",
+          "note": "Depends on the distance.",
+          "usual": {
+            "low": 170,
+            "high": 340,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Go2 Japan",
+                "url": "https://go2-japan.com/blog/is-japan-expensive-2026/"
+              },
+              {
+                "name": "Radical Storage",
+                "url": "https://radicalstorage.com/travel/is-tokyo-expensive/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "coffee",
+          "detail": "Coffee in a speciality café",
+          "note": null,
+          "usual": {
+            "low": 500,
+            "high": 800,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Radical Storage",
+                "url": "https://radicalstorage.com/travel/is-tokyo-expensive/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "water",
+          "detail": "Drink from a vending machine",
+          "note": null,
+          "usual": {
+            "low": 140,
+            "high": 180,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Radical Storage",
+                "url": "https://radicalstorage.com/travel/is-tokyo-expensive/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "quickMeal",
+          "detail": "Bowl of ramen or noodles",
+          "note": null,
+          "usual": {
+            "low": 900,
+            "high": 1500,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Radical Storage",
+                "url": "https://radicalstorage.com/travel/is-tokyo-expensive/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "dinner",
+          "detail": "Mid-range restaurant, per person",
+          "note": null,
+          "usual": {
+            "low": 3000,
+            "high": 6000,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Radical Storage",
+                "url": "https://radicalstorage.com/travel/is-tokyo-expensive/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "beer",
+          "detail": "Beer in an izakaya",
+          "note": null,
+          "usual": {
+            "low": 600,
+            "high": 900,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Radical Storage",
+                "url": "https://radicalstorage.com/travel/is-tokyo-expensive/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "attraction",
+          "detail": "Tokyo Skytree, adult ticket",
+          "note": "From 1,800 for Floor 350 and from 3,000 for both floors. Some days cost more; tickets at the counter cost 500 more.",
+          "usual": {
+            "low": 1800,
+            "high": 3000,
+            "kind": "official",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Tokyo Skytree",
+                "url": "https://www.tokyo-skytree.jp/en/ticket/individual/"
               }
             ]
           }
