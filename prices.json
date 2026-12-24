@@ -1,0 +1,1218 @@
+{
+  "cities": [
+    {
+      "id": "rome",
+      "name": "Rome",
+      "currency": "EUR",
+      "prices": [
+        {
+          "category": "airportTaxi",
+          "detail": "Fiumicino Airport to the city centre, per car",
+          "note": "For taxis licensed by Rome, to addresses inside the Aurelian Walls. Private transfers set their own prices.",
+          "usual": {
+            "low": 55,
+            "high": 55,
+            "kind": "official",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Roma Mobilità",
+                "url": "https://romamobilita.it/muoversi-a-roma/taxi/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "cityTaxi",
+          "detail": "5 km ride in the city, per car",
+          "note": "Low: weekday daytime with no traffic. High: night ride with 10 minutes of slow traffic. Extra bags and phone bookings cost more.",
+          "usual": {
+            "low": 10.15,
+            "high": 19.58,
+            "kind": "calculated",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Roma Mobilità",
+                "url": "https://romamobilita.it/muoversi-a-roma/taxi/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "airportTransit",
+          "detail": "Leonardo Express train, Fiumicino to Termini, one way",
+          "note": null,
+          "usual": {
+            "low": 14,
+            "high": 14,
+            "kind": "official",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Trenitalia",
+                "url": "https://www.trenitalia.com/en/connections/leonardo-express.html"
+              }
+            ]
+          }
+        },
+        {
+          "category": "transitTicket",
+          "detail": "Single BIT ticket, 100 minutes",
+          "note": null,
+          "usual": {
+            "low": 1.5,
+            "high": 1.5,
+            "kind": "official",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "ATAC",
+                "url": "https://www.atac.roma.it/biglietti-e-abbonamenti/bit"
+              }
+            ]
+          }
+        },
+        {
+          "category": "coffee",
+          "detail": "Espresso at the bar",
+          "note": "City averages from two surveys, so many bars charge a little more or less. Sitting at a table can cost more.",
+          "usual": {
+            "low": 1.19,
+            "high": 1.35,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Altroconsumo",
+                "url": "https://www.altroconsumo.it/alimentazione/fare-la-spesa/news/aumento-costo-caffe"
+              },
+              {
+                "name": "RomaIT",
+                "url": "https://www.romait.it/caffe-sempre-piu-caro-a-roma-lespresso-arriva-a-135-euro-la-soglia-di-150-non-e-piu-cosi-lontana.html"
+              }
+            ]
+          }
+        },
+        {
+          "category": "water",
+          "detail": "0.5 l bottle in a bar or restaurant",
+          "note": null,
+          "usual": {
+            "low": 1,
+            "high": 2,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Rome City Now",
+                "url": "https://romecitynow.com/prices-in-rome"
+              }
+            ]
+          }
+        },
+        {
+          "category": "quickMeal",
+          "detail": "Slice of pizza to go",
+          "note": null,
+          "usual": {
+            "low": 3,
+            "high": 4,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Rome City Now",
+                "url": "https://romecitynow.com/prices-in-rome"
+              }
+            ]
+          }
+        },
+        {
+          "category": "dinner",
+          "detail": "Restaurant dinner, per person",
+          "note": "Half of the price the source gives for two people.",
+          "usual": {
+            "low": 25,
+            "high": 75,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Rome City Now",
+                "url": "https://romecitynow.com/prices-in-rome"
+              }
+            ]
+          }
+        },
+        {
+          "category": "beer",
+          "detail": "0.5 l beer in a bar or restaurant",
+          "note": null,
+          "usual": {
+            "low": 4,
+            "high": 7,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Rome City Now",
+                "url": "https://romecitynow.com/prices-in-rome"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketWater",
+          "detail": "1.5 l still water",
+          "note": "From a discount chain up to the Rome average per bottle in a six-pack. A single bottle of a known brand can cost more.",
+          "usual": {
+            "low": 0.25,
+            "high": 0.51,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Todis",
+                "url": "https://todisacasa.it/acqua_343"
+              },
+              {
+                "name": "AcquaSelf24, ministry data",
+                "url": "https://acquaselfh24roma.it/blog/quanto-costa-una-cassa-d-acqua-2026-supermercato-vs-distributore"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketCola",
+          "detail": "1.5 l bottle",
+          "note": null,
+          "usual": null
+        },
+        {
+          "category": "marketBeer",
+          "detail": "0.66 l bottle of lager",
+          "note": "Prices from one discount chain. Other supermarkets can charge more.",
+          "usual": {
+            "low": 0.89,
+            "high": 1.35,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Todis",
+                "url": "https://todisacasa.it/birre_34"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketMilk",
+          "detail": "1 l fresh whole milk",
+          "note": "Prices from one discount chain. Other supermarkets can charge more.",
+          "usual": {
+            "low": 1.19,
+            "high": 1.49,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Todis",
+                "url": "https://todisacasa.it/latte_159"
+              }
+            ]
+          }
+        },
+        {
+          "category": "attraction",
+          "detail": "Colosseum, Forum and Palatine, adult ticket",
+          "note": "Arena and underground tickets cost more.",
+          "usual": {
+            "low": 18,
+            "high": 18,
+            "kind": "official",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Parco archeologico del Colosseo",
+                "url": "https://colosseo.it/biglietti/colosseo-foro-romano-palatino/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "istanbul",
+      "name": "Istanbul",
+      "currency": "TRY",
+      "prices": [
+        {
+          "category": "airportTaxi",
+          "detail": "Istanbul Airport to Taksim, yellow taxi, per car",
+          "note": "Includes a traffic allowance. Tolls are extra.",
+          "usual": {
+            "low": 2190,
+            "high": 2470,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Do in Istanbul",
+                "url": "https://doinistanbul.com/travel-guide/airport-taxi-fare/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "cityTaxi",
+          "detail": "5 km ride in a yellow taxi, per car",
+          "note": "Low: no traffic. High: 10 minutes of waiting. Tolls are extra.",
+          "usual": {
+            "low": 311.54,
+            "high": 411.34,
+            "kind": "calculated",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Taksimus",
+                "url": "https://taksimus.com.tr/istanbul-taksimetre-fiyatlari"
+              }
+            ]
+          }
+        },
+        {
+          "category": "airportTransit",
+          "detail": "Havaist bus, Istanbul Airport to Taksim, one way",
+          "note": null,
+          "usual": {
+            "low": 470,
+            "high": 470,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Lost in Istanbul",
+                "url": "https://lostin.istanbul/articles/transportation/havaist-buses"
+              }
+            ]
+          }
+        },
+        {
+          "category": "transitTicket",
+          "detail": "Single ride with an Istanbulkart",
+          "note": "A single ticket without the card costs 65 TL. Metrobus and Marmaray fares depend on distance.",
+          "usual": {
+            "low": 46.2,
+            "high": 46.2,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Metrodurak",
+                "url": "https://metrodurak.com/istanbul-toplu-tasima-ucretleri"
+              }
+            ]
+          }
+        },
+        {
+          "category": "coffee",
+          "detail": "Turkish coffee in a café",
+          "note": "Chains and tourist spots often charge more.",
+          "usual": {
+            "low": 60,
+            "high": 100,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Tabres",
+                "url": "https://tabres.com/tr/articles/top-10-coffee-shops-in-istanbul"
+              }
+            ]
+          }
+        },
+        {
+          "category": "water",
+          "detail": "0.5 l bottle in a supermarket",
+          "note": "Supermarket prices, September 2026. Kiosks and cafés usually charge more.",
+          "usual": {
+            "low": 6.9,
+            "high": 27.75,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Karekod",
+                "url": "https://www.karekod.org/blog/su-fiyatlari-damacana-su-fiyati/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "quickMeal",
+          "detail": "Chicken döner wrap",
+          "note": "Menu prices from September 2026.",
+          "usual": {
+            "low": 165,
+            "high": 350,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Sini Istanbul",
+                "url": "https://sini.istanbul/guides/istanbul-food-prices-guide"
+              }
+            ]
+          }
+        },
+        {
+          "category": "dinner",
+          "detail": "Mid-range dinner without drinks, per person",
+          "note": "Prices from November 2026.",
+          "usual": {
+            "low": 750,
+            "high": 2000,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Sini Istanbul",
+                "url": "https://sini.istanbul/guides/istanbul-food-prices-guide"
+              }
+            ]
+          }
+        },
+        {
+          "category": "beer",
+          "detail": "0.5 l draft beer in a bar",
+          "note": null,
+          "usual": null
+        },
+        {
+          "category": "marketWater",
+          "detail": "1.5 l still water",
+          "note": "Prices from September 2026, cheapest to best-known brand.",
+          "usual": {
+            "low": 11.9,
+            "high": 47.5,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Karekod",
+                "url": "https://www.karekod.org/blog/su-fiyatlari-damacana-su-fiyati/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketCola",
+          "detail": "1 l bottle",
+          "note": "Price from 5 December 2026.",
+          "usual": {
+            "low": 71,
+            "high": 71,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Karekod",
+                "url": "https://www.karekod.org/blog/icecek-fiyatlari/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketBeer",
+          "detail": "0.5 l can of Efes, Tuborg Gold or Carlsberg",
+          "note": "Tuborg and Carlsberg went up on 23 December 2026.",
+          "usual": {
+            "low": 125,
+            "high": 160,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Karekod",
+                "url": "https://www.karekod.org/blog/bira-fiyatlari/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketMilk",
+          "detail": "1 l milk",
+          "note": "Cheapest and dearest of five supermarket chains.",
+          "usual": {
+            "low": 35,
+            "high": 99.5,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "neredeucuz",
+                "url": "https://neredeucuz.com.tr/fiyat/sut"
+              }
+            ]
+          }
+        },
+        {
+          "category": "attraction",
+          "detail": "Topkapı Palace with Harem, foreign visitor",
+          "note": null,
+          "usual": {
+            "low": 2750,
+            "high": 2750,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Istanbul Tourist Information",
+                "url": "https://istanbul-tourist-information.com/topkapi-palace-visitor-update/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bangkok",
+      "name": "Bangkok",
+      "currency": "THB",
+      "prices": [
+        {
+          "category": "airportTaxi",
+          "detail": "Suvarnabhumi Airport to the city centre, metered, per car",
+          "note": "Includes the 50 baht airport surcharge and expressway tolls.",
+          "usual": {
+            "low": 400,
+            "high": 650,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Out Thailand",
+                "url": "https://outthailand.com/guide/bangkok-airport-to-city/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "cityTaxi",
+          "detail": "5 km ride in a metered taxi, per car",
+          "note": "Low: no traffic. High: 10 minutes of slow traffic. Large taxis start 5 baht higher.",
+          "usual": {
+            "low": 61,
+            "high": 91,
+            "kind": "calculated",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "NaJade",
+                "url": "https://djnajade.com/taxi-in-bangkok/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "airportTransit",
+          "detail": "Airport Rail Link, Suvarnabhumi to Phaya Thai",
+          "note": null,
+          "usual": {
+            "low": 45,
+            "high": 45,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Out Thailand",
+                "url": "https://outthailand.com/guide/bangkok-airport-to-city/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "transitTicket",
+          "detail": "BTS Skytrain, single journey",
+          "note": "The fare depends on distance.",
+          "usual": {
+            "low": 17,
+            "high": 65,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Bangkok Spirit",
+                "url": "https://www.bangkok-spirit.com/guides/bts-skytrain-guide/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "coffee",
+          "detail": "Fresh coffee from a street stall",
+          "note": "Cafés and hotels charge more.",
+          "usual": {
+            "low": 30,
+            "high": 50,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Thai Budget Planner",
+                "url": "https://thaibudgetplanner.com/news/2026-09-28-cheap-travel-thailand-7-eleven-prices"
+              }
+            ]
+          }
+        },
+        {
+          "category": "water",
+          "detail": "600 ml bottle at 7-Eleven",
+          "note": null,
+          "usual": {
+            "low": 7,
+            "high": 14,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Thai Budget Planner",
+                "url": "https://thaibudgetplanner.com/news/2026-09-28-cheap-travel-thailand-7-eleven-prices"
+              }
+            ]
+          }
+        },
+        {
+          "category": "quickMeal",
+          "detail": "Street food dish at a local stall",
+          "note": "The same source reports 100 to 180 baht in tourist areas.",
+          "usual": {
+            "low": 40,
+            "high": 70,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Off Path Thailand",
+                "url": "https://offpaththailand.com/bangkok-street-food-prices-2026/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "dinner",
+          "detail": "Mid-range Thai dinner, per person",
+          "note": null,
+          "usual": {
+            "low": 280,
+            "high": 480,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "EveryCity Guide",
+                "url": "https://everycity.guide/journal/cost-of-living-bangkok-2026"
+              }
+            ]
+          }
+        },
+        {
+          "category": "beer",
+          "detail": "Large bottle (630 ml) in a simple local restaurant",
+          "note": "Hotels and beach bars charge more.",
+          "usual": {
+            "low": 70,
+            "high": 90,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Thai Budget Planner",
+                "url": "https://thaibudgetplanner.com/news/2026-09-28-cheap-travel-thailand-7-eleven-prices"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketWater",
+          "detail": "1.5 l still water at 7-Eleven",
+          "note": "Prices from September 2026.",
+          "usual": {
+            "low": 14,
+            "high": 20,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Thai Budget Planner",
+                "url": "https://thaibudgetplanner.com/news/2026-09-28-cheap-travel-thailand-7-eleven-prices"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketCola",
+          "detail": "1.5 l bottle at Lotus's",
+          "note": "The sale price is per bottle when you buy two.",
+          "usual": {
+            "low": 34,
+            "high": 34,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Lotus's",
+                "url": "https://www.lotuss.com/th/smartx/product/coke-soft-drink-original-15l-single-18017541"
+              }
+            ],
+            "saleFrom": 28
+          }
+        },
+        {
+          "category": "marketBeer",
+          "detail": "0.62 l bottle of Chang at 7-Eleven",
+          "note": "Checked by the newspaper in March 2026, when a price rise was expected.",
+          "usual": {
+            "low": 59,
+            "high": 62,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "The Nation",
+                "url": "https://www.nationthailand.com/news/general/40063602"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketMilk",
+          "detail": "2 l fresh milk at Lotus's",
+          "note": null,
+          "usual": {
+            "low": 99,
+            "high": 101.5,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Lotus's",
+                "url": "https://www.lotuss.com/en/category/milk-and-beverages-1/fresh-milk"
+              }
+            ],
+            "saleFrom": 94
+          }
+        },
+        {
+          "category": "attraction",
+          "detail": "Grand Palace, foreign visitor",
+          "note": null,
+          "usual": {
+            "low": 500,
+            "high": 500,
+            "kind": "official",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "The Grand Palace",
+                "url": "https://www.royalgrandpalace.th/en/home"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "prague",
+      "name": "Prague",
+      "currency": "CZK",
+      "prices": [
+        {
+          "category": "airportTaxi",
+          "detail": "Airport to the city centre, per car",
+          "note": "Low: average UberX ride. High: the city’s maximum for a metered taxi to the main station, without waiting.",
+          "usual": {
+            "low": 543,
+            "high": 830,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Around Prague",
+                "url": "https://aroundprague.cz/en/guides/taxi-in-prague-fares-uber-bolt-airport-2026"
+              },
+              {
+                "name": "Prague Airport",
+                "url": "https://www.prg.aero/en/unofficial-taxi-services"
+              }
+            ]
+          }
+        },
+        {
+          "category": "cityTaxi",
+          "detail": "5 km ride in a metered taxi, per car",
+          "note": "Based on the city’s maximum rates. High: 10 minutes of waiting. App rides have no maximum.",
+          "usual": {
+            "low": 280,
+            "high": 350,
+            "kind": "calculated",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "City of Prague",
+                "url": "https://praha.eu/taxi"
+              }
+            ]
+          }
+        },
+        {
+          "category": "airportTransit",
+          "detail": "Airport Express bus to the main station, one way",
+          "note": "City bus 59 plus metro is cheaper and takes a normal ticket.",
+          "usual": {
+            "low": 200,
+            "high": 200,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Praha Airport guide",
+                "url": "https://prahaairport.cz/doprava-na-letiste/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "transitTicket",
+          "detail": "30-minute ticket",
+          "note": "36 in the app, 39 on paper, 42 by text message.",
+          "usual": {
+            "low": 36,
+            "high": 42,
+            "kind": "official",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "PID",
+                "url": "https://pid.cz/jizdne-a-tarif/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "coffee",
+          "detail": "Cappuccino in a specialty café",
+          "note": null,
+          "usual": {
+            "low": 70,
+            "high": 90,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Kafe Kakao",
+                "url": "https://www.kafekakao.cz/kava-praha-vyberova-kavarny-a-prazirny-pruvodce/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "water",
+          "detail": "0.5 l bottle in a shop",
+          "note": null,
+          "usual": null
+        },
+        {
+          "category": "quickMeal",
+          "detail": "Weekday lunch menu in a restaurant",
+          "note": null,
+          "usual": {
+            "low": 180,
+            "high": 250,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Discovering Prague",
+                "url": "https://discoveringprague.com/is-prague-expensive/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "dinner",
+          "detail": "Svíčková or goulash in a traditional restaurant",
+          "note": "One main course without drinks, from two restaurants' own menus.",
+          "usual": {
+            "low": 295,
+            "high": 325,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "U Fleků",
+                "url": "https://ufleku.cz/restaurace/jidelni-listek/"
+              },
+              {
+                "name": "U Bílého lva",
+                "url": "https://www.ubileholva.eu/jidelni-listek/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "beer",
+          "detail": "0.5 l draft beer in an ordinary pub",
+          "note": "The same source reports 150 to 160 on Old Town Square.",
+          "usual": {
+            "low": 55,
+            "high": 80,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "The Best of Bohemia",
+                "url": "https://thebestofbohemia.com/beer-prices-prague-pubs-tipping/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketWater",
+          "detail": "1.5 l Magnesia water",
+          "note": "Usual prices worked out from the discounts in this week's flyers. The top is a small shop's flyer price.",
+          "usual": {
+            "low": 18.9,
+            "high": 19.9,
+            "kind": "calculated",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Kupi.cz flyers",
+                "url": "https://www.kupi.cz/slevy/mineralni-pramenite-vody"
+              }
+            ],
+            "saleFrom": 14.9
+          }
+        },
+        {
+          "category": "marketCola",
+          "detail": "1.5 l bottle",
+          "note": "Usual prices worked out from the discounts in this week's flyers. The lowest sale price needs a store loyalty card.",
+          "usual": {
+            "low": 31.8,
+            "high": 31.8,
+            "kind": "calculated",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Kupi.cz flyers",
+                "url": "https://www.kupi.cz/slevy/limonady"
+              }
+            ],
+            "saleFrom": 24.9
+          }
+        },
+        {
+          "category": "marketBeer",
+          "detail": "0.5 l Gambrinus",
+          "note": "Usual prices worked out from the discounts in this week's flyers. Glass bottles add a 3 Kč deposit.",
+          "usual": {
+            "low": 16.8,
+            "high": 22.8,
+            "kind": "calculated",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Kupi.cz flyers",
+                "url": "https://www.kupi.cz/slevy/pivo"
+              }
+            ],
+            "saleFrom": 12.9
+          }
+        },
+        {
+          "category": "marketMilk",
+          "detail": "1 l fresh milk",
+          "note": "Usual prices worked out from the discounts in this week's flyers.",
+          "usual": {
+            "low": 29.6,
+            "high": 38.5,
+            "kind": "calculated",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Kupi.cz flyers",
+                "url": "https://www.kupi.cz/slevy/mleko"
+              }
+            ],
+            "saleFrom": 21.9
+          }
+        },
+        {
+          "category": "attraction",
+          "detail": "Prague Castle, basic adult ticket",
+          "note": null,
+          "usual": {
+            "low": 450,
+            "high": 450,
+            "kind": "official",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Prague City Tourism",
+                "url": "https://prague.eu/en/objevujte/prague-castle-prazsky-hrad/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "yerevan",
+      "name": "Yerevan",
+      "currency": "AMD",
+      "prices": [
+        {
+          "category": "airportTaxi",
+          "detail": "Zvartnots Airport to the city centre, app taxi",
+          "note": "Drivers waiting in the arrivals hall often ask for more.",
+          "usual": {
+            "low": 2000,
+            "high": 4000,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Armenia Guidebook",
+                "url": "https://armeniaguidebook.com/transport/taxi-apps-armenia/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "cityTaxi",
+          "detail": "App taxi ride across the city",
+          "note": "Prices rise at busy times.",
+          "usual": {
+            "low": 600,
+            "high": 1500,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Solo Travel Armenia",
+                "url": "https://solotravel.am/armenia-travel-costs-budget/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "airportTransit",
+          "detail": "Airport bus to the city centre, one way",
+          "note": "Bus 201 costs 300, bus 100 costs 500.",
+          "usual": {
+            "low": 300,
+            "high": 500,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Airport Transfer Portal",
+                "url": "https://www.airporttransferportal.com/airport-guides/evn/cost-to-city"
+              }
+            ]
+          }
+        },
+        {
+          "category": "transitTicket",
+          "detail": "Single bus or metro ride",
+          "note": null,
+          "usual": {
+            "low": 150,
+            "high": 150,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Wikivoyage",
+                "url": "https://en.wikivoyage.org/wiki/Yerevan"
+              }
+            ]
+          }
+        },
+        {
+          "category": "coffee",
+          "detail": "Coffee in a café",
+          "note": null,
+          "usual": {
+            "low": 600,
+            "high": 1200,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Solo Travel Armenia",
+                "url": "https://solotravel.am/armenia-travel-costs-budget/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "water",
+          "detail": "0.5 l local bottle in a supermarket",
+          "note": "Kiosks and cafés usually charge more.",
+          "usual": {
+            "low": 170,
+            "high": 250,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "SAS Supermarket",
+                "url": "https://www.sas.am/en/catalog/voda/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "quickMeal",
+          "detail": "Lunch in a local canteen",
+          "note": null,
+          "usual": {
+            "low": 1500,
+            "high": 3000,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Solo Travel Armenia",
+                "url": "https://solotravel.am/armenia-travel-costs-budget/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "dinner",
+          "detail": "Restaurant dinner without drinks, per person",
+          "note": null,
+          "usual": {
+            "low": 5000,
+            "high": 9000,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Solo Travel Armenia",
+                "url": "https://solotravel.am/armenia-travel-costs-budget/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "beer",
+          "detail": "Local beer in a bar",
+          "note": null,
+          "usual": {
+            "low": 600,
+            "high": 1500,
+            "kind": "guide",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Solo Travel Armenia",
+                "url": "https://solotravel.am/armenia-travel-costs-budget/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketWater",
+          "detail": "1.5 l Armenian still or mineral water",
+          "note": "Prices from one supermarket chain.",
+          "usual": {
+            "low": 250,
+            "high": 360,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "SAS Supermarket",
+                "url": "https://www.sas.am/en/catalog/voda/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketCola",
+          "detail": "1.5 l bottle",
+          "note": "Price from one supermarket chain.",
+          "usual": {
+            "low": 790,
+            "high": 790,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "SAS Supermarket",
+                "url": "https://www.sas.am/en/catalog/cocacolaaa/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketBeer",
+          "detail": "0.5 l Armenian beer",
+          "note": "Prices from one supermarket chain.",
+          "usual": {
+            "low": 530,
+            "high": 670,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "SAS Supermarket",
+                "url": "https://www.sas.am/en/catalog/pivo/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "marketMilk",
+          "detail": "About 1 l of Armenian milk",
+          "note": "Prices from one supermarket chain.",
+          "usual": {
+            "low": 660,
+            "high": 920,
+            "kind": "listed",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "SAS Supermarket",
+                "url": "https://www.sas.am/en/catalog/moloko/"
+              }
+            ]
+          }
+        },
+        {
+          "category": "attraction",
+          "detail": "Matenadaran, adult ticket",
+          "note": null,
+          "usual": {
+            "low": 2000,
+            "high": 2000,
+            "kind": "official",
+            "checked": "2026-12-24",
+            "sources": [
+              {
+                "name": "Matenadaran",
+                "url": "https://matenadaran.am/en/matenadaran/museum-and-gallery/working-hours-and-tickets/"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
